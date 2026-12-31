@@ -16,6 +16,7 @@ Main repository with the LaTeX sources of the slides: https://github.com/giovast
 - [Tutorial 6 - Full Data Driven Pipeline](https://colab.research.google.com/github/giovastabile/probai-winter-school-2027_notebooks/blob/main/LESSON_3/ezyrb_tut_2.ipynb)
 - [Tutorial 7 - DMD example](https://colab.research.google.com/github/giovastabile/probai-winter-school-2027_notebooks/blob/main/LESSON_4/DMD_example.ipynb)
 - [Tutorial 8 - AS example](https://colab.research.google.com/github/giovastabile/probai-winter-school-2027_notebooks/blob/main/LESSON_5/Example_AS.ipynb)
+- [Bonus - PINNs with PINA](https://colab.research.google.com/github/giovastabile/probai-winter-school-2027_notebooks/blob/main/LESSON_5/pinns.ipynb)
 - [Tutorial 9 - PINN Pytorch](https://colab.research.google.com/github/giovastabile/probai-winter-school-2027_notebooks/blob/main/LESSON_6/pinn_tut.ipynb)
 - [Tutorial 10 - PINN PINA](https://colab.research.google.com/github/giovastabile/probai-winter-school-2027_notebooks/blob/main/LESSON_6/pina_tut.ipynb)
 
