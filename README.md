@@ -2,8 +2,6 @@
 
 Exercise material (Colab notebooks and slides) for the Prob_AI Hub Winter School 2027.
 
-Main repository with the LaTeX sources of the slides: https://github.com/giovastabile/probai-winter-school-2027
-
 ## Notebooks
 
 - [image example](https://colab.research.google.com/github/giovastabile/probai-winter-school-2027_notebooks/blob/main/LESSON_1/image.ipynb)
